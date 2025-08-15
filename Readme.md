@@ -93,6 +93,7 @@ python frontend.py
 
 ## IMPORTANT
 ### Make sure backend python script is running in a separate terminal
+By - Jagriti Kumari
 
 
 
